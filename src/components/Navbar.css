@@ -1,0 +1,42 @@
+.navbar {
+    width: 100%;
+    padding: 1.8rem 3rem; /* increased padding */
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    backdrop-filter: blur(14px);
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 3rem; /* slightly larger gap */
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-links li {
+    font-size: 1.2rem; /* increased size */
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav-links li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease;
+    font-size: 1.25rem; /* increased link size */
+  }
+  
